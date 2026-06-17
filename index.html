@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Core Logic Solutions — Webentwicklung, Hosting & Support</title>
+<meta name="description" content="Core Logic Solutions: moderne Websites, Redesigns, Hosting-Betreuung und Full-Stack Webentwicklung mit persönlichem Support." />
+<meta name="theme-color" content="#0b1220" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="assets/logo.jpg" />
+</head>
+<body>
+
+<header class="nav" data-nav>
+  <a class="nav__brand" href="#top" aria-label="Core Logic Solutions">
+    <img class="nav__logo" src="assets/logo-header.png" alt="Core Logic Solutions">
+  </a>
+  <nav class="navbar" aria-label="Hauptnavigation">
+    <ul class="nav__links">
+      <li><a href="#services">Leistungen</a></li>
+      <li><a href="#projects">Projekte</a></li>
+      <li><a href="#why">Warum wir</a></li>
+      <li><a href="#process">Ablauf</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+  </nav>
+  <a href="https://wa.me/4915758291646?text=Hallo%20CoreLogic%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20kostenlose%20Beratung." target="_blank" rel="noopener noreferrer" class="btn btn--primary nav__cta">Kostenlose Beratung</a>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__grid"></div>
+    <div class="hero__glow"></div>
+    <div class="hero__orb hero__orb--one"></div>
+    <div class="hero__orb hero__orb--two"></div>
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <span class="eyebrow reveal">Web Development · Hosting · Support</span>
+        <h1 class="reveal">Moderne Websites.<br/><span class="grad">Persönlich betreut.</span></h1>
+        <p class="lead reveal">Von der ersten Idee bis zum laufenden Betrieb — individuell gestaltet, schnell geladen und dauerhaft zuverlässig.</p>
+        <div class="hero__cta reveal">
+          <a href="#contact" class="btn btn--primary">Projekt starten</a>
+          <a href="#services" class="btn btn--ghost">Leistungen ansehen</a>
+        </div>
+        <ul class="hero__meta reveal">
+          <li><strong>100%</strong><span>individuelles Design</span></li>
+          <li><strong>&lt; 1s</strong><span>Ladezeit-Ziel</span></li>
+          <li><strong>1:1</strong><span>persönlicher Support</span></li>
+        </ul>
+      </div>
+      <div class="hero__visual reveal">
+        <div class="card-stack">
+          <div class="code-card">
+            <div class="code-card__top"><span></span><span></span><span></span><em>core-logic.app</em></div>
+            <pre><code><span class="t">const</span> <span class="v">site</span> = {
+  <span class="k">design</span>: <span class="s">'individuell'</span>,
+  <span class="k">performance</span>: <span class="n">99</span>,
+  <span class="k">support</span>: <span class="s">'persönlich'</span>,
+  <span class="k">hosting</span>: <span class="b">true</span>,
+};</code></pre>
+          </div>
+          <div class="metric-card">
+            <div><span>Performance</span><strong>99</strong></div>
+            <div><span>SEO</span><strong>100</strong></div>
+            <div><span>Accessibility</span><strong>98</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="eyebrow">Leistungen</span>
+        <h2>Alles für deinen professionellen Webauftritt</h2>
+        <p>Vier klar abgegrenzte Bereiche — kombinierbar je nach Bedarf.</p>
+      </header>
+
+      <div class="grid grid--services">
+        <article class="svc reveal">
+          <div class="svc__num">01</div>
+          <h3>Website Erstellung</h3>
+          <p>Moderne, schnelle und responsive Websites für Unternehmen, die professionell online auftreten wollen.</p>
+          <ul>
+            <li>Individuelles Design</li><li>Mobile First</li><li>SEO-Grundlage</li><li>Schnelle Ladezeiten</li>
+          </ul>
+        </article>
+        <article class="svc reveal">
+          <div class="svc__num">02</div>
+          <h3>Website Redesign</h3>
+          <p>Veraltete Webauftritte werden zu modernen, benutzerfreundlichen und schnellen Websites.</p>
+          <ul>
+            <li>Komplettes Design-Update</li><li>Bessere Benutzerführung</li><li>Mobile Optimierung</li><li>Modernes UI/UX</li>
+          </ul>
+        </article>
+        <article class="svc reveal">
+          <div class="svc__num">03</div>
+          <h3>Live Support</h3>
+          <p>Laufender Support, damit deine Website jederzeit zuverlässig funktioniert.</p>
+          <ul>
+            <li>Fehlerbehebung in Echtzeit</li><li>Kleine Änderungen & Anpassungen</li><li>Sicherheitschecks</li><li>Schnelle Reaktionszeit</li>
+          </ul>
+        </article>
+        <article class="svc reveal">
+          <div class="svc__num">04</div>
+          <h3>Web Hosting Betreuung</h3>
+          <p>Deine Website sicher und zuverlässig online halten — ohne Stress mit Technik.</p>
+          <ul>
+            <li>Hosting- & Domain-Setup</li><li>Performance-Optimierung</li><li>Server-Betreuung</li><li>Backup-Systeme</li>
+          </ul>
+        </article>
+        <article class="svc svc--wide reveal">
+          <div class="svc__num">05</div>
+          <h3>Full-Stack Web Development</h3>
+          <p>Komplette Webentwicklung von Frontend bis Backend — inklusive Datenbanken, APIs und Web-Apps.</p>
+          <div class="svc__tags">
+            <span>Frontend</span><span>Backend</span><span>API-Entwicklung</span><span>Datenbank</span><span>Web-Apps</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section--projects">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="eyebrow">Ausgewähltes Projekt</span>
+        <h2>Websites, die wirklich im Einsatz sind</h2>
+        <p>Keine Konzeptstudie, sondern ein live erreichbares Projekt mit klarem geschäftlichem Nutzen.</p>
+      </header>
+
+      <article class="project-card reveal">
+        <a class="project-card__visual" href="http://verleihservicealex.net" target="_blank" rel="noopener noreferrer" aria-label="Verleihservicealex Website öffnen">
+          <img src="assets/verleihservice-bild-e3.jpg" alt="Fahrzeug mit Dachbox und Anhänger von Verleihservicealex">
+          <span class="project-card__status"><i></i> Live-Projekt</span>
+          <span class="project-card__open">Website öffnen <b>↗</b></span>
+        </a>
+        <div class="project-card__content">
+          <div class="project-card__topline">
+            <span>01 / Webdesign & Entwicklung</span>
+            <span>Ravensburg</span>
+          </div>
+          <div>
+            <h3>Verleihservicealex</h3>
+            <p>Moderner Webauftritt für einen regionalen Verleihservice. Das Angebot rund um Dachboxen, Fahrradträger, Anhänger und Schneeketten wird übersichtlich präsentiert und führt Interessenten schnell zur Anfrage.</p>
+          </div>
+          <ul class="project-card__features">
+            <li>Responsive Webdesign</li>
+            <li>Klarer Anfragefluss</li>
+            <li>SEO-Grundlage</li>
+            <li>Dark Mode & Sprache</li>
+          </ul>
+          <div class="project-card__footer">
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="http://verleihservicealex.net" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Live ansehen ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" class="section section--alt">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="eyebrow">Warum Core Logic Solutions</span>
+        <h2>Mehr als nur eine Webseite</h2>
+        <p>Ich kümmere mich nicht nur um den Auftritt, sondern darum, dass alles dauerhaft funktioniert.</p>
+      </header>
+
+      <div class="grid grid--why">
+        <article class="why reveal">
+          <h3>Hosting, Betreuung & Live-Fehlerbehebung</h3>
+          <p>Komplette Einrichtung von Hosting und Domain. Persönliche Betreuung statt anonymem Support, schnelle Hilfe bei Problemen und ein direkter Ansprechpartner für Änderungen.</p>
+        </article>
+        <article class="why reveal">
+          <h3>Website nach Wunsch angepasst</h3>
+          <p>Keine Baukasten-Optik: individuelles Design, Farben, Stil und Funktionen passend zum Unternehmen — optimiert für Handy, Tablet und Desktop.</p>
+        </article>
+        <article class="why reveal">
+          <h3>Kostenloses Beratungsgespräch</h3>
+          <p>Ein unverbindliches Erstgespräch, ehrliche Einschätzung zum Projekt und transparente Preise ohne versteckte Kosten.</p>
+        </article>
+        <article class="why reveal">
+          <h3>Kostenloser Vorschlag vor dem Kauf</h3>
+          <p>Erste Design-Ideen vor Projektstart — eine Vorschau, wie die neue Website aussehen könnte. Mehr Sicherheit vor der Entscheidung.</p>
+        </article>
+        <article class="why reveal">
+          <h3>Schneller, persönlicher Support</h3>
+          <p>Direkter Kontakt ohne Ticketsystem. Unterstützung auch außerhalb üblicher Arbeitszeiten — persönlich statt automatisiert.</p>
+        </article>
+        <article class="why reveal">
+          <h3>Faire, klare Konditionen</h3>
+          <p>Verständliche Angebote, planbare Kosten und flexible Anpassungen — auch nach Fertigstellung.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="section">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="eyebrow">Ablauf</span>
+        <h2>So arbeiten wir zusammen</h2>
+      </header>
+      <ol class="steps">
+        <li class="reveal"><span>01</span><h4>Erstgespräch</h4><p>Kostenlos und unverbindlich. Wir klären Ziele, Umfang und Wünsche.</p></li>
+        <li class="reveal"><span>02</span><h4>Vorschlag</h4><p>Du bekommst eine erste Design-Idee, bevor du dich entscheidest.</p></li>
+        <li class="reveal"><span>03</span><h4>Umsetzung</h4><p>Entwicklung, Hosting-Setup und Optimierung — mit klaren Zwischenständen.</p></li>
+        <li class="reveal"><span>04</span><h4>Betreuung</h4><p>Live-Support, Updates und Erweiterungen, solange du möchtest.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="cta">
+    <div class="container cta__inner reveal">
+      <div>
+        <span class="eyebrow">Kostenlose Beratung</span>
+        <h2>Lass uns über dein Projekt sprechen.</h2>
+        <p>Unverbindlich, ehrlich und mit transparenten Preisen.</p>
+        <a class="whatsapp-link" href="https://wa.me/4915758291646" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true">
+            <svg viewBox="0 0 32 32" role="img">
+              <path d="M16 3.2A12.6 12.6 0 0 0 5.1 22.1L3.5 28.8l6.9-1.6A12.6 12.6 0 1 0 16 3.2Zm0 22.9c-2 0-4-.6-5.7-1.6l-.4-.2-4.1 1 1.1-4-.3-.4A10.3 10.3 0 1 1 16 26.1Zm5.7-7.7c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.3-.4.3-.7.1-2-.9-3.5-2.6-4.4-4.5-.2-.3 0-.6.1-.7l.5-.6.3-.6c.1-.2 0-.5 0-.7l-1-2.4c-.3-.6-.6-.6-.8-.6h-.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.2s1.4 3.7 1.6 4c.2.3 2.8 4.3 6.8 6 .9.4 1.7.6 2.3.7 1 .3 1.9.3 2.6.2.8-.1 1.8-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.5-.3-.8-.5Z"/>
+            </svg>
+          </span>
+          <div><small>Direkt per WhatsApp</small><strong>+49 1575 8291646</strong></div>
+          <b>↗</b>
+        </a>
+      </div>
+      <form class="form" data-form onsubmit="return false;">
+        <label>Name<input type="text" name="name" required placeholder="Dein Name"></label>
+        <label>E-Mail<input type="email" name="email" required placeholder="name@firma.de"></label>
+        <label>Unternehmen<input type="text" name="company" placeholder="optional"></label>
+        <label>Nachricht<textarea name="message" rows="4" required placeholder="Worum geht's?"></textarea></label>
+        <button class="btn btn--primary" type="submit">Per WhatsApp senden</button>
+        <p class="form__hint" data-form-hint></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <span class="brand-name">CORE<span>LOGIC</span></span>
+      <p>Moderne Websites mit persönlicher Betreuung.</p>
+      <a class="footer__whatsapp" href="https://wa.me/4915758291646" target="_blank" rel="noopener noreferrer">WhatsApp: +49 1575 8291646</a>
+    </div>
+    <ul>
+      <li><a href="#services">Leistungen</a></li>
+      <li><a href="#projects">Projekte</a></li>
+      <li><a href="#why">Warum wir</a></li>
+      <li><a href="#process">Ablauf</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+    <small>© <span data-year></span> Core Logic Solutions</small>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
